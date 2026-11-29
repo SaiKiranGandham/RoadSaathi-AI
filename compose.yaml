@@ -1,0 +1,7 @@
+
+services:
+  roadsaathi:
+    build: .
+    container_name: roadsaathi-ai
+    ports:
+      - "5000:5000"
