@@ -1,0 +1,118 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RoadSaathi AI - Road Safety</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<header class="header">
+    <h1>🚗 RoadSaathi AI</h1>
+    <p>Voice-First Vehicle-to-Vehicle Road Safety System</p>
+    <span class="live-status">● Prototype Active</span>
+</header>
+
+<main class="container">
+
+    <section class="hero">
+        <h2>Your Voice Can Help Save Lives.</h2>
+        <p>Share road hazards. Receive alerts. Help other drivers travel safely.</p>
+    </section>
+
+    <section class="dashboard">
+
+        <div class="card">
+            <h2>📢 Share a Road Alert</h2>
+            <p class="description">Report accidents, potholes, traffic jams or roadblocks.</p>
+
+            <label for="vehicle">Select Vehicle</label>
+            <select id="vehicle">
+                <option value="Vehicle A">Vehicle A</option>
+                <option value="Vehicle B">Vehicle B</option>
+            </select>
+
+            <label for="location">Your Location</label>
+            <input id="location" type="text"
+                   placeholder="Example: Madhapur, Hyderabad">
+
+            <label for="message">Describe the Road Hazard</label>
+            <textarea id="message" rows="4"
+                      placeholder="Example: Accident ahead near Madhapur"></textarea>
+
+            <div class="button-group">
+                <button id="micButton" class="mic-button" type="button">
+                    🎤 Speak
+                </button>
+                <button id="sendButton" class="send-button" type="button">
+                    Send Alert →
+                </button>
+            </div>
+
+            <p id="status" class="status" role="status">
+                Ready to share a road alert.
+            </p>
+        </div>
+
+        <div class="card">
+            <h2>🚨 Incoming Road Alerts</h2>
+            <p class="description">
+                Alerts from the other vehicle will appear here.
+            </p>
+
+            <div id="alerts" class="alerts">
+                <div class="empty-state">
+                    <span>🛣️</span>
+                    <p>No road alerts received yet.</p>
+                </div>
+            </div>
+
+            <button id="soundButton" class="sound-button" type="button">
+                🔊 Enable Voice Warnings
+            </button>
+        </div>
+
+    </section>
+
+    <section class="how-it-works">
+        <h2>How RoadSaathi Works</h2>
+
+        <div class="steps">
+            <div class="step">
+                <span>🎤</span>
+                <h3>1. Speak</h3>
+                <p>Driver reports a road hazard.</p>
+            </div>
+
+            <div class="step">
+                <span>🧠</span>
+                <h3>2. Detect</h3>
+                <p>System identifies the hazard.</p>
+            </div>
+
+            <div class="step">
+                <span>📡</span>
+                <h3>3. Share</h3>
+                <p>Alert is shared with another vehicle.</p>
+            </div>
+
+            <div class="step">
+                <span>🔊</span>
+                <h3>4. Warn</h3>
+                <p>Receiving driver hears a warning.</p>
+            </div>
+        </div>
+    </section>
+
+</main>
+
+<footer>
+    <p>RoadSaathi AI | Safer Roads Through Voice Technology</p>
+    <small>Prototype demonstration. Vehicle communication is simulated.</small>
+</footer>
+
+<script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>

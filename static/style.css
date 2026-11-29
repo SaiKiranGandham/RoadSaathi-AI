@@ -1,0 +1,297 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    background: #f1f5f9;
+    color: #172033;
+}
+
+.header {
+    background: linear-gradient(120deg, #0b1733, #123c68);
+    color: white;
+    text-align: center;
+    padding: 30px 15px;
+}
+
+.header h1 {
+    font-size: 32px;
+    margin-bottom: 8px;
+}
+
+.header p {
+    color: #d4e5fa;
+    font-size: 14px;
+}
+
+.live-status {
+    display: inline-block;
+    margin-top: 15px;
+    background: #123f39;
+    color: #75f0c0;
+    padding: 7px 14px;
+    border-radius: 20px;
+    font-size: 12px;
+}
+
+.container {
+    max-width: 1100px;
+    margin: auto;
+    padding: 30px 20px;
+}
+
+.hero {
+    text-align: center;
+    padding: 25px 10px 35px;
+}
+
+.hero h2 {
+    color: #102c50;
+    font-size: 32px;
+    margin-bottom: 12px;
+}
+
+.hero p {
+    color: #64748b;
+    font-size: 15px;
+}
+
+.dashboard {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 25px;
+}
+
+.card {
+    background: white;
+    padding: 28px;
+    border-radius: 16px;
+    box-shadow: 0 5px 22px rgba(15, 23, 42, 0.07);
+    border: 1px solid #e2e8f0;
+}
+
+.card h2 {
+    color: #12345b;
+    font-size: 21px;
+    margin-bottom: 10px;
+}
+
+.description {
+    color: #718096;
+    font-size: 13px;
+    line-height: 1.6;
+    margin-bottom: 23px;
+}
+
+label {
+    display: block;
+    font-size: 13px;
+    font-weight: 700;
+    margin: 17px 0 8px;
+    color: #334155;
+}
+
+input, select, textarea {
+    width: 100%;
+    padding: 12px 14px;
+    border: 1px solid #cbd5e1;
+    border-radius: 9px;
+    font-family: inherit;
+    font-size: 14px;
+    background: white;
+    color: #172033;
+    outline: none;
+}
+
+input:focus, select:focus, textarea:focus {
+    border-color: #2563eb;
+    box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.1);
+}
+
+textarea {
+    resize: vertical;
+}
+
+.button-group {
+    display: flex;
+    gap: 12px;
+    margin-top: 20px;
+}
+
+button {
+    border: none;
+    border-radius: 9px;
+    padding: 13px 18px;
+    font-size: 14px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+button:hover {
+    transform: translateY(-2px);
+    opacity: 0.92;
+}
+
+button:disabled {
+    cursor: not-allowed;
+    opacity: 0.6;
+}
+
+.mic-button {
+    background: #e0ecff;
+    color: #164b91;
+    flex: 1;
+}
+
+.send-button {
+    background: #1764c0;
+    color: white;
+    flex: 1.4;
+}
+
+.status {
+    margin-top: 17px;
+    color: #64748b;
+    font-size: 13px;
+    min-height: 20px;
+}
+
+.alerts {
+    min-height: 230px;
+    max-height: 380px;
+    overflow-y: auto;
+}
+
+.empty-state {
+    text-align: center;
+    padding: 45px 10px;
+    color: #94a3b8;
+}
+
+.empty-state span {
+    font-size: 38px;
+}
+
+.empty-state p {
+    margin-top: 12px;
+    font-size: 14px;
+}
+
+.alert-item {
+    background: #fff7ed;
+    border: 1px solid #fed7aa;
+    border-left: 5px solid #ea580c;
+    padding: 15px;
+    border-radius: 9px;
+    margin-bottom: 12px;
+}
+
+.alert-item h3 {
+    color: #9a3412;
+    font-size: 15px;
+    margin-bottom: 7px;
+}
+
+.alert-item p {
+    color: #475569;
+    font-size: 13px;
+    line-height: 1.6;
+    overflow-wrap: anywhere;
+    margin-top: 5px;
+}
+
+.alert-time {
+    color: #94a3b8;
+    font-size: 11px;
+    margin-top: 7px;
+}
+
+.sound-button {
+    width: 100%;
+    margin-top: 15px;
+    background: #e0f2fe;
+    color: #075985;
+}
+
+.how-it-works {
+    margin-top: 35px;
+    background: white;
+    padding: 28px;
+    border-radius: 16px;
+    box-shadow: 0 5px 22px rgba(15, 23, 42, 0.05);
+}
+
+.how-it-works h2 {
+    text-align: center;
+    color: #12345b;
+    margin-bottom: 25px;
+}
+
+.steps {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 15px;
+}
+
+.step {
+    text-align: center;
+    padding: 15px 8px;
+}
+
+.step span {
+    font-size: 30px;
+}
+
+.step h3 {
+    margin: 12px 0 8px;
+    color: #1e4774;
+    font-size: 15px;
+}
+
+.step p {
+    color: #718096;
+    font-size: 12px;
+    line-height: 1.6;
+}
+
+footer {
+    text-align: center;
+    padding: 25px 15px;
+    color: #64748b;
+    font-size: 13px;
+}
+
+footer small {
+    display: block;
+    margin-top: 7px;
+    font-size: 11px;
+}
+
+@media (max-width: 750px) {
+    .dashboard {
+        grid-template-columns: 1fr;
+    }
+
+    .steps {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .hero h2 {
+        font-size: 25px;
+    }
+}
+
+@media (max-width: 420px) {
+    .button-group {
+        flex-direction: column;
+    }
+
+    .card {
+        padding: 20px;
+    }
+}
