@@ -163,9 +163,8 @@ Some improvements I would like to explore are:
 - **Status:** Prototype Development
 
 ## Demo and Source Code
-
-- **Live Demo:** Add your deployed application URL here.
-- **GitHub Repository:** Add your repository URL here.
+Live Demo: https://roadsaathi-ai.onrender.com
+GitHub Repository: https://github.com/SaiKiranGandham/RoadSaathi-AI
 
 ---
 
